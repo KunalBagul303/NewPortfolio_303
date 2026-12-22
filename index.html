@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <title>Kunal Bagul | Full-Stack Developer in Pune</title>
+  <meta name="description" content="Explore Kunal Bagul’s MERN stack projects, web development internships, skills and experience in Pune, India.">
+  <link rel="icon" href="assets/kb.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/DMSans_700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/heroimg.jpeg" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+  <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .85a11.44 11.44 0 0 0-3.62 22.29c.57.11.78-.25.78-.55v-2.13c-3.19.69-3.86-1.35-3.86-1.35-.52-1.33-1.27-1.68-1.27-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.34.95.11-.74.4-1.25.73-1.54-2.55-.29-5.23-1.27-5.23-5.67 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.17a10.9 10.9 0 0 1 5.72 0c2.19-1.48 3.15-1.17 3.15-1.17.62 1.58.23 2.75.11 3.04a4.43 4.43 0 0 1 1.18 3.08c0 4.41-2.69 5.38-5.25 5.66.41.35.78 1.05.78 2.12v3.16c0 .31.2.67.79.55A11.44 11.44 0 0 0 12 .85Z"/></symbol>
+  <symbol id="linkedin" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" fill-rule="evenodd" d="M3.2 1.4h17.6q1.8 0 1.8 1.8v17.6q0 1.8-1.8 1.8H3.2q-1.8 0-1.8-1.8V3.2q0-1.8 1.8-1.8ZM4.6 9.4v10h3.1v-10ZM6.2 4.3a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 1 0 0-3.6Zm3.5 5.1v10h3.1v-5.1q0-2.5 1.9-2.5 1.7 0 1.7 2.5v5.1h3.1v-5.8q0-4.5-3.6-4.5-2.2 0-3.2 1.7V9.4Z"/></symbol>
+  <symbol id="instagram" viewBox="0 0 24 24"><rect x="2.4" y="2.4" width="19.2" height="19.2" rx="5.4"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.8" cy="6.3" r="1.3" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 8 6q1 .7 2 0l8-6"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-5.5 10-8 12-2.5-2-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+  <symbol id="file" viewBox="0 0 24 24"><path d="M6 2h8l5 5v13q0 2-2 2H6q-2 0-2-2V4q0-2 2-2Zm7 0v6h6m-11 4h7m-7 4h7"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4.2 4.2l1.5 1.5m12.6 12.6 1.5 1.5m0-15.6-1.5 1.5M5.7 18.3l-1.5 1.5"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20.8 13.5A9 9 0 0 1 10.5 3.2a9 9 0 1 0 10.3 10.3Z"/></symbol>
+  <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/></symbol>
+  <symbol id="chat" viewBox="0 0 24 24"><path d="M21.5 11.5a9.3 9.3 0 0 1-9.6 9A11 11 0 0 1 7.4 19.5L2 21l1.6-5a9.1 9.1 0 0 1-1.2-4.5 9.6 9.1 0 1 1 19.1 0Z"/><path d="M8 12h.1m3.9 0h.1m3.9 0h.1" stroke-width="2.5"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="m7 4 13 8-13 8Z"/></symbol>
+  <symbol id="copy-icon" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h1"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+  <symbol id="award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6.5"/><path d="m7 13-2 9 7-3 7 3-2-9m-8-4 2 2 4-4"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+</svg>
+<a class="skip" href="#home">Skip to content</a>
+<header class="header">
+ <div class="wrap mast">
+   <a class="brand" href="#home" aria-label="Kunal Bagul home">KB<span>.</span></a>
+   <nav id="navigation" aria-label="Main navigation">
+     <a href="#home" aria-current="location">Home</a>
+     <a href="#projects">Projects</a>
+     <a href="#experience">Experience</a>
+     <a href="#about">About</a>
+     <a href="#skills">Skills</a>
+     <a href="#contact" class="nav-contact">Contact</a>
+   </nav>
+   <div class="actions">
+     <button id="theme" aria-label="Switch to light mode"><svg class="icon" aria-hidden="true"><use href="#sun"/></svg><svg class="icon" aria-hidden="true"><use href="#moon"/></svg></button>
+     <a class="btn outline contact-btn" href="#contact">Let’s talk <svg class="icon" aria-hidden="true"><use href="#chat"/></svg></a>
+     <button id="menu" aria-controls="navigation" aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button>
+   </div>
+ </div>
+</header>
+<main>
+ <section id="home" aria-labelledby="intro">
+  <div class="wrap hero">
+    <div class="intro">
+      <div class="available"><span></span>Available for work</div>
+      <h1 id="intro">Kunal Bagul<span>.</span></h1>
+      <p class="role">Full-Stack Developer</p>
+      <p class="lead">I build web apps with React, Node.js, Express and MongoDB, from the interface to the API.</p>
+      <div class="buttons">
+        <a class="btn primary" href="#projects"><svg class="icon" aria-hidden="true"><use href="#grid"/></svg>View projects</a>
+        <a class="btn outline" href="https://drive.google.com/file/d/1ioTCX0eTwld8eKwylF9JPUC3xLSWMFH-/view?usp=sharing" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>View resume</a>
+      </div>
+      <div class="byline"><div class="socials">
+  <a href="https://github.com/KunalBagul303" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg></a>
+  <a href="https://www.linkedin.com/in/kunal-bagul-b65264319/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg></a>
+  <a href="mailto:kunalbagul315@gmail.com" aria-label="Email Kunal"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg></a>
+  <a href="https://www.instagram.com/kunal_bagul303/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#instagram"/></svg></a>
+</div><span class="location"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Pune, India</span></div>
+    </div>
+    <div class="portrait">
+  <svg class="composition" viewBox="0 0 610 610" role="img" aria-label="Portrait of Kunal Bagul">
+    <defs>
+      <clipPath id="cutout">
+        <path d="M39 809 Q39 794 42 783 Q40 772 45 752 Q70 626 103 561 L105 555 Q128 532 162 516 L210 493 235 485 Q245 477 263 471 Q270 437 309 427 L310 408 294 371 Q281 373 274 348 Q262 330 265 293 L264 258 257 233 Q252 209 259 188 Q262 164 289 141 Q316 118 347 115 Q388 98 409 116 Q438 114 449 134 Q483 137 497 175 Q511 196 508 229 L502 269 Q518 286 504 321 Q501 344 487 356 L482 376 471 403 471 423 Q488 427 497 441 L512 466 522 469 525 474 Q559 483 578 498 L613 509 659 536 Q680 545 692 595 Q728 703 728 803 L723 819 718 920 672 1090 72 1100Z"/>
+      </clipPath>
+      <linearGradient id="yellow" x2=".85" y2="1">
+        <stop stop-color="#ffda47"/><stop offset="1" stop-color="#ffb800"/>
+      </linearGradient>
+      <linearGradient id="fade" x2="0" y2="1">
+        <stop offset=".68" stop-color="white"/><stop offset=".81" stop-color="white" stop-opacity=".82"/><stop offset=".98" stop-color="white" stop-opacity="0"/>
+      </linearGradient>
+      <mask id="bust"><rect width="610" height="610" fill="url(#fade)"/></mask>
+      <pattern id="half" width="10" height="10" patternUnits="userSpaceOnUse">
+        <circle cx="5" cy="5" r="1.6" fill="currentColor"/>
+      </pattern>
+      <pattern id="ink" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+        <circle cx="1" cy="1" r=".8" fill="#1e1400" opacity=".24"/>
+      </pattern>
+      <path id="spark" d="M0-30C2-7 5-3 24 0 5 3 2 7 0 30-2 7-5 3-24 0-5-3-2-7 0-30"/>
+    </defs>
+    <g class="accents">
+      <path fill="url(#half)" d="M420 81h106v110H420zM47 344h106v120H47z" opacity=".36"/>
+      <g fill="none" stroke="currentColor" stroke-width="1.2">
+        <circle cx="310" cy="305" r="235" opacity=".25" stroke-dasharray="3 7"/>
+        <path d="M115 175 A235 235 0 0 1 293 70 M540 257 A235 235 0 0 1 491 455" opacity=".45"/>
+      </g>
+      <circle cx="310" cy="305" r="212" fill="url(#yellow)"/>
+      <circle cx="310" cy="305" r="212" fill="url(#ink)"/>
+      <g class="orbit">
+        <ellipse cx="307" cy="324" rx="308" ry="89" transform="rotate(-24 307 324)" fill="none" stroke="var(--orbit)" stroke-width="1.8"/>
+      </g>
+      <circle cx="115" cy="175" r="5" fill="var(--gold)"/>
+      <circle cx="538" cy="365" r="4.5" fill="var(--gold)"/>
+    </g>
+    <g transform="translate(48 -34) scale(.68)" clip-path="url(#cutout)">
+      <rect width="768" height="900" fill="var(--bg)"/>
+    </g>
+    <g mask="url(#bust)">
+      <g transform="translate(48 -34) scale(.68)" clip-path="url(#cutout)">
+        <image href="assets/heroimg.jpeg" width="768" height="1107" class="photo"/>
+      </g>
+    </g>
+    <g fill="var(--gold)">
+      <use href="#spark" transform="translate(492 107) rotate(10) scale(1.05)"/>
+      <use href="#spark" transform="translate(524 77) scale(.43)"/>
+      <use href="#spark" transform="translate(50 381) scale(.62)"/>
+    </g>
+    <g class="brush" fill="none" stroke="var(--gold)" stroke-width="5" stroke-linecap="round">
+      <path d="m158 80-10-25m-8 39-23-17m14 38-26-4"/>
+    </g>
+    <g transform="translate(408 499) rotate(-10)" class="signature">
+      <text x="0" y="0" fill="currentColor">Kunal Bagul</text>
+      <path d="M-9 14 Q61 3 173 15 Q94 13 21 23" fill="none" stroke="var(--gold)" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+  </svg>
+</div>
+  </div>
+  <div class="stack-strip" aria-label="Main technologies">
+ <div class="wrap stack-line">
+  <span><svg viewBox="0 0 40 36" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.9"><ellipse cx="20" cy="18" rx="18.5" ry="7.1"/><ellipse cx="20" cy="18" rx="18.5" ry="7.1" transform="rotate(60 20 18)"/><ellipse cx="20" cy="18" rx="18.5" ry="7.1" transform="rotate(-60 20 18)"/></g><circle cx="20" cy="18" r="3.4" fill="currentColor"/></svg>React</span>
+  <span><svg viewBox="0 0 38 40" aria-hidden="true"><path d="M19 2 35 11v18l-16 9-16-9V11Z" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="8" y="26" fill="currentColor" font-size="17" font-weight="bold">JS</text></svg>Node.js</span>
+  <span><svg viewBox="0 0 20 40" aria-hidden="true"><path d="M10 0C10 5 2 11 2 21s7 13 7 15l1 4h1v-5c5-4 7-9 7-15 0-8-7-15-8-20Z" fill="currentColor"/><path d="M10 12v23" stroke="var(--bg)"/></svg>MongoDB</span>
+  <span><b class="ex">ex</b>Express.js</span>
+  <span><b class="js">JS</b>JavaScript</span>
+  <span><svg viewBox="0 0 48 30" aria-hidden="true"><path fill="currentColor" d="M24 0Q14.4 0 12 10q3.6-5 8.4-4C25 7 27 13 36 13q9.6 0 12-10-3.6 5-8.4 4C35 6 33 0 24 0ZM12 16Q2.4 16 0 26q3.6-5 8.4-4C13 23 15 29 24 29q9.6 0 12-10-3.6 5-8.4 4C23 22 21 16 12 16Z"/></svg>Tailwind CSS</span>
+ </div>
+</div>
+ </section>
+ <section class="wrap section" id="projects" aria-labelledby="project-label">
+  <div class="section-head">
+   <h2 id="project-label">Projects<span>.</span></h2>
+   <div class="filter" role="group" aria-label="Filter projects">
+    <button data-kind="all" aria-pressed="true">All</button>
+    <button data-kind="full" aria-pressed="false">Full-stack</button>
+    <button data-kind="front" aria-pressed="false">Frontend</button>
+   </div>
+  </div>
+  <div class="projects">
+   <article class="project" data-category="full">
+    <div class="cover"><div class="resume-art" aria-hidden="true">
+  <div class="paper back-paper"></div>
+  <div class="paper">
+    <div class="paper-title">Kunal Bagul</div><small>Full-Stack Developer</small>
+    <b>Experience</b><em></em><em></em><em></em>
+    <b>Projects</b><em></em><em></em><em></em>
+    <b>Education</b><em></em>
+  </div>
+  <svg class="ai" viewBox="0 0 80 80"><path d="M34 14Q37 43 63 45 37 49 34 74 30 49 6 45 30 42 34 14M60 3Q62 18 77 20 62 22 60 36 58 22 44 20 58 18 60 3" fill="white"/></svg>
+</div></div>
+    <h3>AI Resume Builder</h3>
+    <p>Import a resume, refine the writing with Gemini and export a PDF. I built the live preview, template editor and public sharing flow.</p>
+    <ul class="tags"><li>React</li><li>Node.js</li><li>MongoDB</li><li>Gemini AI</li></ul>
+    <div class="destinations">
+     <a href="https://resume-ai-builder-1-bv8q.onrender.com/" aria-label="Live demo of AI Resume Builder" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#play"/></svg>Live demo</a>
+     <a href="https://github.com/KunalBagul303/Resume-AI-Builder" aria-label="AI Resume Builder on GitHub" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>Source code</a>
+    </div>
+   </article>
+   <article class="project" data-category="full">
+    <div class="cover"><div class="travel-art" aria-hidden="true">
+  <div class="stay"><div class="scene scene-1"></div>Malibu</div>
+  <div class="stay"><div class="scene scene-2"></div>Lakefront cabin</div>
+  <div class="stay"><div class="scene scene-3"></div>Mountain retreat</div>
+</div></div>
+    <h3>Wanderlust</h3>
+    <p>Find a stay on a map, post a listing and leave a review. I built the listing editor, image uploads and access controls for hosts.</p>
+    <ul class="tags"><li>EJS</li><li>Express</li><li>MongoDB</li><li>Leaflet</li></ul>
+    <div class="destinations">
+     <button id="sample" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#play"/></svg>Sample preview</button>
+     <a href="https://github.com/KunalBagul303/WANDERLUST" aria-label="Wanderlust on GitHub" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>Source code</a>
+    </div>
+   </article>
+   <article class="project" data-category="full">
+    <div class="cover"><img loading="lazy" width="1536" height="1024" src="assets/zerodha.webp" alt="Zerodha Clone project artwork"></div>
+    <h3>Zerodha Clone</h3>
+    <p>A stock trading interface with a dashboard and backend APIs for viewing holdings, positions and orders.</p>
+    <ul class="tags"><li>React</li><li>Node.js</li><li>Express</li><li>MongoDB</li></ul>
+    <div class="destinations">
+     <a href="https://zerodha-fullstack-ui.onrender.com" aria-label="Live demo of Zerodha Clone" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#play"/></svg>Live demo</a>
+     <a href="https://github.com/KunalBagul303/ZERODHA-FullStack-" aria-label="Zerodha Clone on GitHub" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>Source code</a>
+    </div>
+   </article>
+   <article class="project" data-category="front">
+    <div class="cover"><img loading="lazy" width="1536" height="1024" src="assets/netflix.webp" alt="Netflix Clone project artwork"></div>
+    <h3>Netflix Clone</h3>
+    <p>A responsive recreation of the Netflix landing page. I used CSS layouts and media queries to adapt the signup section and feature panels.</p>
+    <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+    <div class="destinations">
+     <a href="https://kunalbagul303.github.io/Clone_Netflix/" aria-label="Live demo of Netflix Clone" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#play"/></svg>Live demo</a>
+     <a href="https://github.com/KunalBagul303/Clone_Netflix" aria-label="Netflix Clone on GitHub" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>Source code</a>
+    </div>
+   </article>
+   <article class="project" data-category="front">
+    <div class="cover"><img loading="lazy" width="1536" height="1024" src="assets/spotify.webp" alt="Spotify Clone project artwork"></div>
+    <h3>Spotify Clone</h3>
+    <p>A music player interface with a library sidebar, playlists and playback controls. I worked on spacing, hierarchy and responsive layouts.</p>
+    <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+    <div class="destinations">
+     <a href="https://kunalbagul303.github.io/Spotify_clone303/" aria-label="Live demo of Spotify Clone" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#play"/></svg>Live demo</a>
+     <a href="https://github.com/KunalBagul303/Spotify_clone303" aria-label="Spotify Clone on GitHub" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>Source code</a>
+    </div>
+   </article>
+   <article class="project" data-category="front">
+    <div class="cover"><img loading="lazy" width="1536" height="1024" src="assets/simonsay.webp" alt="Simon Says project artwork"></div>
+    <h3>Simon Says</h3>
+    <p>A memory game that adds a new colour to the sequence each round. JavaScript checks each move and tracks the level reached.</p>
+    <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+    <div class="destinations">
+     <a href="https://kunalbagul303.github.io/Simon_Says303/" aria-label="Live demo of Simon Says" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#play"/></svg>Live demo</a>
+     <a href="https://github.com/KunalBagul303/Simon_Says303" aria-label="Simon Says on GitHub" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>Source code</a>
+    </div>
+   </article>
+  </div>
+  <button class="btn outline" id="expand" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg><span>Show 4 more projects</span></button>
+  <span class="sr-only" id="project-count" aria-live="polite"></span>
+ </section>
+ <section class="block" id="experience" aria-labelledby="xp-title">
+  <div class="wrap section">
+   <h2 id="xp-title">Experience<span>.</span></h2>
+   <article class="job">
+    <div><p class="date">Jul 2026 – Sep 2026</p><p>Pune, India · Remote</p></div>
+    <div>
+     <h3>Web Development Intern</h3>
+     <h4>Axlero Innovative Solutions</h4>
+     <p>I built web features with React, Node.js, Express and MongoDB. I tested changes with teammates, fixed bugs and took part in code reviews.</p>
+    </div>
+   </article>
+   <article class="job">
+    <div><p class="date">Jan 2026 – Feb 2026</p><p>Pune, India · Remote</p></div>
+    <div>
+     <h3>Intern Software Engineer · MERN Stack</h3>
+     <h4>ScaleFull Technologies</h4>
+     <p>I built responsive React components and REST APIs with Express and MongoDB. I also worked with the team to trace issues from the interface to the backend.</p>
+    </div>
+   </article>
+  </div>
+ </section>
+ <section id="about" class="wrap section about" aria-labelledby="about-title">
+  <div class="photo-frame"><img src="assets/aboutimg.jpeg" loading="lazy" width="1024" height="1536" alt="Kunal Bagul outdoors in front of a stone arch"></div>
+  <div>
+   <h2 id="about-title">About me<span>.</span></h2>
+   <p>I’m Kunal, a final-year Computer Engineering student based in Pune. I enjoy working on both sides of an application. In Wanderlust, that meant thinking about how a traveller explores a map and how a host manages a listing.</p>
+   <p>After two remote internships, I’m looking for a web development role or a paid internship in Pune or with a remote team.</p>
+   <div class="qualification">
+    <h3>Education</h3>
+    <strong>B.E. in Computer Engineering</strong>
+    <p>SKNSITS, Lonavala · CGPA 8.40/10</p>
+    <p>Jun 2023 – Expected Jun 2027</p>
+   </div>
+   <div class="qualification">
+    <h3>Certification</h3>
+    <strong>Oracle Cloud Infrastructure 2025 Certified Generative AI Professional</strong>
+    <p>Sep 2025 <a href="https://drive.google.com/file/d/1CY19bb2w2dL0pdYR9pvn81FPuBBZfJHH/view?usp=sharing" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#award"/></svg>View certificate</a></p>
+   </div>
+  </div>
+ </section>
+ <section id="skills" class="wrap section" aria-labelledby="skills-title">
+  <h2 id="skills-title">Technical skills<span>.</span></h2>
+  <div class="skill-groups">
+   <div><h3>Frontend</h3><ul class="tags"><li>React.js</li><li>JavaScript</li><li>HTML5</li><li>CSS3</li><li>Tailwind CSS</li><li>Bootstrap</li><li>Material UI</li><li>EJS</li></ul></div>
+   <div><h3>Backend</h3><ul class="tags"><li>Node.js</li><li>Express.js</li><li>REST APIs</li><li>JWT authentication</li></ul></div>
+   <div><h3>Data & languages</h3><ul class="tags"><li>MongoDB</li><li>Mongoose</li><li>SQL</li><li>Java</li></ul></div>
+   <div><h3>AI & media</h3><ul class="tags"><li>Google Gemini</li><li>ImageKit</li><li>Cloudinary</li></ul></div>
+   <div><h3>Developer tools</h3><ul class="tags"><li>Git</li><li>GitHub</li><li>VS Code</li><li>MongoDB Compass</li></ul></div>
+   <div><h3>Deployment</h3><ul class="tags"><li>Vercel</li><li>Render</li></ul></div>
+  </div>
+ </section>
+ <section id="contact" class="block" aria-labelledby="contact-title">
+  <div class="wrap section contact">
+   <div>
+    <h2 id="contact-title">Let’s talk<span>.</span></h2>
+    <p>Have a role or a project in mind? Send me a few details.</p>
+    <div class="email-line"><a href="mailto:kunalbagul315@gmail.com">kunalbagul315@gmail.com</a><button id="copy" aria-label="Copy email address" title="Copy email address"><svg class="icon" aria-hidden="true"><use href="#copy-icon"/></svg></button></div>
+    <p id="copy-status" role="status"></p>
+    <div class="socials">
+  <a href="https://github.com/KunalBagul303" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg></a>
+  <a href="https://www.linkedin.com/in/kunal-bagul-b65264319/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg></a>
+  <a href="mailto:kunalbagul315@gmail.com" aria-label="Email Kunal"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg></a>
+  <a href="https://www.instagram.com/kunal_bagul303/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#instagram"/></svg></a>
+</div>
+   </div>
+   <form id="compose" action="mailto:kunalbagul315@gmail.com" method="post" enctype="text/plain">
+    <label>Name<input type="text" name="name" required maxlength="70" autocomplete="name" placeholder="Your name"></label>
+    <label>Email<input type="email" name="email" required maxlength="150" autocomplete="email" placeholder="you@company.com"></label>
+    <label>Subject<input type="text" name="subject" required maxlength="120" placeholder="What’s this about?"></label>
+    <label>Message<textarea name="message" rows="4" required maxlength="1200" placeholder="Tell me about the opportunity"></textarea></label>
+    <button type="submit" class="btn primary"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Open email draft</button>
+    <p id="form-status" role="status">Review and send the message in your email app.</p>
+   </form>
+  </div>
+ </section>
+</main>
+<footer class="wrap"><span>© <span id="year">2026</span> Kunal Bagul</span><a href="#home">Back to top</a></footer>
+<dialog id="preview" aria-labelledby="wander-title">
+ <div class="modal-head">
+  <h2 id="wander-title">Wanderlust<span>.</span></h2>
+  <button class="icon-btn" id="close-preview" aria-label="Close preview"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+ </div>
+ <p>Explore sample stays from the project’s listing data.</p>
+ <div class="sample-controls">
+  <label><svg class="icon" aria-hidden="true"><use href="#search"/></svg><input id="search-stays" type="search" aria-label="Search sample stays" placeholder="Search stays or cities" autofocus></label>
+  <select id="sort-stays" aria-label="Sort stays">
+   <option value="default">Featured</option><option value="low">Price, low first</option><option value="high">Price, high first</option>
+  </select>
+ </div>
+ <div class="results">
+  <details data-price="1500"><summary><span class="scene scene-1"></span><span>Cozy Beachfront Cottage<small>Malibu, California</small></span><span>₹1,500<small>per night</small></span></summary><p>Enjoy ocean views and direct access to the beach from a quiet cottage in Malibu.</p></details>
+  <details data-price="1200"><summary><span class="scene scene-2"></span><span>Lakefront Cabin<small>New Hampshire</small></span><span>₹1,200<small>per night</small></span></summary><p>Spend the day on the lake and unwind in a cabin in the White Mountains of New Hampshire.</p></details>
+  <details data-price="1000"><summary><span class="scene scene-3"></span><span>Mountain Retreat<small>Aspen, Colorado</small></span><span>₹1,000<small>per night</small></span></summary><p>A peaceful mountain cabin surrounded by nature, with space to unplug and unwind.</p></details>
+ </div>
+ <p class="empty" role="status" hidden>No matching stays. <button type="button" id="clear">Clear search</button></p>
+</dialog>
+</body>
+</html>

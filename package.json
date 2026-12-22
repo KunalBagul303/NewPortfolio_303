@@ -1,0 +1,16 @@
+{
+  "name": "kunal-bagul-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal web development portfolio of Kunal Bagul",
+  "scripts": {
+    "start": "node tools.mjs serve",
+    "dev": "node tools.mjs serve",
+    "test": "node --check app.js && node tools.mjs check",
+    "build": "node --check app.js && node tools.mjs build",
+    "preview": "node tools.mjs preview"
+  },
+  "engines": {
+    "node": ">=20.13"
+  }
+}
