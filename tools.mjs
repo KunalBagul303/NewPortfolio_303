@@ -46,8 +46,16 @@ if (action === 'serve' || action === 'preview') {
   const types = {'.html':'text/html; charset=utf-8', '.css':'text/css; charset=utf-8',
     '.js':'text/javascript; charset=utf-8', '.svg':'image/svg+xml', '.jpeg':'image/jpeg',
     '.webp':'image/webp', '.woff':'font/woff', '.txt':'text/plain; charset=utf-8'};
-  const port = Number(process.env.PORT || 5173);
-  const host = process.env.HOST || '127.0.0.1';
+  function flag(name, fallback) {
+    const arg = process.argv.find(value => value.startsWith(name + '='));
+    if (arg) return arg.slice(name.length + 1);
+    const index = process.argv.indexOf(name);
+    return index < 0 ? fallback : process.argv[index + 1];
+  }
+  const port = Number(flag('--port', process.env.PORT || 5173));
+  const host = flag('--host', process.env.HOST || '127.0.0.1');
+  assert(Number.isInteger(port) && port > 0 && port < 65536, 'Use a valid port number.');
+  assert(host && !host.startsWith('--'), 'Provide a hostname after --host.');
   const server = createServer((req, res) => {
     const path = req.url.split('?')[0].slice(1) || 'index.html';
     if (!['GET','HEAD'].includes(req.method) || !pages.has(path)) {
