@@ -3,6 +3,55 @@
 const get = (selector) => document.querySelector(selector);
 const all = (selector) => Array.from(document.querySelectorAll(selector));
 
+// The original title remains readable without scripts and by screen readers.
+function startRoleAnimation() {
+  const primary = get('.role-label').textContent;
+  const roles = [primary, 'MERN Stack Developer', 'React.js Developer', 'Node.js Developer'];
+  const display = get('.role-text');
+  const toggle = get('#role-toggle');
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let role = 0;
+  let deleting = true;
+  let paused = false;
+  let timer;
+
+  function step() {
+    const title = roles[role];
+    const length = display.textContent.length + (deleting ? -1 : 1);
+    display.textContent = title.slice(0, length);
+    let delay = deleting ? 40 : 86;
+    if (length === 0) {
+      role = (role + 1) % roles.length;
+      deleting = false;
+      delay = 185;
+    } else if (length === title.length) {
+      deleting = true;
+      delay = 2300;
+    }
+    timer = setTimeout(step, delay);
+  }
+
+  function sync() {
+    clearTimeout(timer);
+    if (reduced.matches) role = 0;
+    display.textContent = roles[role];
+    deleting = true;
+    const playing = !paused && !reduced.matches && !document.hidden;
+    display.classList.toggle('typing', playing);
+    toggle.hidden = reduced.matches;
+    toggle.classList.toggle('paused', paused);
+    toggle.title = paused ? 'Play title animation' : 'Pause title animation';
+    toggle.setAttribute('aria-label', toggle.title);
+    if (playing) timer = setTimeout(step, 2300);
+  }
+  toggle.addEventListener('click', () => { paused = !paused; sync(); });
+  reduced.addEventListener('change', sync);
+  document.addEventListener('visibilitychange', sync);
+  sync();
+}
+
+startRoleAnimation();
+
 const theme = get('#theme');
 function useTheme(light) {
   document.documentElement.classList.toggle('light', light);

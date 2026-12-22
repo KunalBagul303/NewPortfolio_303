@@ -85,6 +85,20 @@ nav a[aria-current]::before {transform:scaleX(1)}
 .light .available>span {background:#188749}
 h1 {font-weight:700;font-size:clamp(4rem,7.45vw,6.64rem);letter-spacing:-.067em;word-spacing:.026em;line-height:1.05;white-space:nowrap;margin-left:-.05em}
 .role {font:700 clamp(1.75rem,3vw,2.8rem)/1.2 var(--display);color:var(--accent);letter-spacing:-.044em;margin-block:.55rem 1.3rem}
+/* Reserve one title line as characters appear and disappear. */
+.role {display:grid;grid-template-columns:1fr;position:relative;width:max-content;white-space:nowrap}
+.role-label,.role-text {grid-area:1/1}
+.role-label {clip-path:inset(50%);user-select:none}
+.role-text.typing::after {content:"";display:inline-block;width:.065em;height:.91em;margin-left:.08em;vertical-align:-.08em;background:currentColor;animation:cursor 1s step-end infinite}
+@keyframes cursor {50% {opacity:0}}
+#role-toggle {position:absolute;left:calc(100% + .28em);top:50%;transform:translateY(-50%);height:2rem;width:2rem;display:grid;place-items:center;border-radius:50%;color:var(--muted);opacity:0;transition:opacity .18s}
+#role-toggle::before {content:"";width:9px;height:12px;border-inline:3px solid currentColor}
+#role-toggle.paused::before {width:0;height:0;border:6px solid transparent;border-left:10px solid currentColor;margin-left:8px}
+.role:hover #role-toggle,#role-toggle:focus-visible,#role-toggle.paused {opacity:1}
+#role-toggle:hover {color:var(--accent);background:var(--line)}
+@media (hover:none) {#role-toggle {opacity:.65}}
+@media (max-width:380px) {.intro .role {font-size:6.6vw}}
+@media (prefers-reduced-motion:reduce) {.role-text::after,#role-toggle {display:none}}
 .lead {max-width:28em;width:94%;font-size:clamp(1.05rem,1.34vw,1.19rem);line-height:1.65;letter-spacing:-.012em;text-wrap:pretty}
 .buttons {gap:1rem;margin-top:2.15rem}
 .byline {gap:1.6rem;margin-top:2.15rem}
@@ -260,7 +274,7 @@ details p {padding-bottom:1rem}
   .wrap {width:min(89%,34rem)}
   .hero {display:flex;flex-direction:column;justify-content:center;padding:2.75rem 0 0;text-align:center}
   h1 {font-size:clamp(2.9rem,13.6vw,5rem)}
-  .role {font-size:clamp(1.55rem,6.65vw,2.2rem);margin:.4rem 0 .9rem}
+  .role {font-size:clamp(1.55rem,6.65vw,2.2rem);margin:.4rem auto .9rem}
   .available {font-size:.72rem;margin-bottom:.9rem}
   .available,.buttons,.byline {justify-content:center}
   .lead {margin-inline:auto;width:100%;max-width:26rem;text-wrap:balance;line-height:1.55}
