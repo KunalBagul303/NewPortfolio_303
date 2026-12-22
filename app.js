@@ -56,7 +56,7 @@ const theme = get('#theme');
 function useTheme(light) {
   document.documentElement.classList.toggle('light', light);
   theme.setAttribute('aria-label', light ? 'Switch to dark mode' : 'Switch to light mode');
-  get('meta[name="theme-color"]').content = light ? '#fdfdfb' : '#101010';
+  get('meta[name="theme-color"]').content = light ? '#faf8ff' : '#171327';
 }
 try {
   useTheme(localStorage.getItem('portfolio-theme') === 'light');
@@ -88,10 +88,12 @@ document.addEventListener('keydown', event => {
 document.addEventListener('focusin', event => {
   if (!event.target.closest('.mast') && nav.classList.contains('open')) setMenu(false);
 });
+const header = get('.header');
 const navItems = all('nav a');
 const sections = navItems.map(link => get(link.hash));
 function highlightSection() {
-  const marker = get('.header').offsetHeight + 60;
+  header.classList.toggle('scrolled', window.scrollY > 12);
+  const marker = header.offsetHeight + 60;
   let current = 0;
   sections.forEach((section, index) => {
     if (section.getBoundingClientRect().top <= marker) current = index;

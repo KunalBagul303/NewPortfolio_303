@@ -1,5 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 68 44">
-  <path fill="#ffcb32" d="M4 5h8v14L25 5h10L20 21l15 18H24L12 24v15H4z"/>
-  <path fill="#ffcb32" fill-rule="evenodd" d="M33 5h14q11 0 11 9 0 5-5 7 6 2 6 8 0 10-12 10H33zm8 7v6h6q3 0 3-3t-4-3zm0 13v7h6q4 0 4-3.5T47 25z"/>
-  <circle cx="64" cy="36" r="3.5" fill="#ffcb32"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 82 44">
+  <path fill="#c4a6ff" d="M4 5h8v14L25 5h10L20 21l15 18H24L12 24v15H4z"/>
+  <path fill="#c4a6ff" fill-rule="evenodd" d="M33 5h14q11 0 11 9 0 5-5 7 6 2 6 8 0 10-12 10H33zm8 7v6h6q3 0 3-3t-4-3zm0 13v7h6q4 0 4-3.5T47 25z"/>
+  <g transform="translate(70 12) scale(.57)" fill="#c4a6ff">
+    <rect x="-18" y="-2" width="36" height="4" rx=".2" transform="rotate(0)"/>
+    <rect x="-18" y="-2" width="36" height="4" rx=".2" transform="rotate(36)"/>
+    <rect x="-18" y="-2" width="36" height="4" rx=".2" transform="rotate(72)"/>
+    <rect x="-18" y="-2" width="36" height="4" rx=".2" transform="rotate(108)"/>
+    <rect x="-18" y="-2" width="36" height="4" rx=".2" transform="rotate(144)"/>
+  </g>
 </svg>

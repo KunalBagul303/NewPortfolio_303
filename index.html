@@ -3,10 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101010">
+  <meta name="theme-color" content="#171327">
   <title>Kunal Bagul | Full-Stack Developer in Pune</title>
   <meta name="description" content="Explore Kunal Bagul’s MERN stack projects, web development internships, skills and experience in Pune, India.">
   <link rel="icon" href="assets/kb.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/SpaceGrotesk_700Bold.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="assets/fonts/DMSans_700Bold.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="assets/heroimg.jpeg" as="image">
   <link rel="stylesheet" href="styles.css">
@@ -19,11 +20,8 @@
   <symbol id="instagram" viewBox="0 0 24 24"><rect x="2.4" y="2.4" width="19.2" height="19.2" rx="5.4"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.8" cy="6.3" r="1.3" fill="currentColor" stroke="none"/></symbol>
   <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 8 6q1 .7 2 0l8-6"/></symbol>
   <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-5.5 10-8 12-2.5-2-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
-  <symbol id="file" viewBox="0 0 24 24"><path d="M6 2h8l5 5v13q0 2-2 2H6q-2 0-2-2V4q0-2 2-2Zm7 0v6h6m-11 4h7m-7 4h7"/></symbol>
   <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4.2 4.2l1.5 1.5m12.6 12.6 1.5 1.5m0-15.6-1.5 1.5M5.7 18.3l-1.5 1.5"/></symbol>
   <symbol id="moon" viewBox="0 0 24 24"><path d="M20.8 13.5A9 9 0 0 1 10.5 3.2a9 9 0 1 0 10.3 10.3Z"/></symbol>
-  <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/></symbol>
-  <symbol id="chat" viewBox="0 0 24 24"><path d="M21.5 11.5a9.3 9.3 0 0 1-9.6 9A11 11 0 0 1 7.4 19.5L2 21l1.6-5a9.1 9.1 0 0 1-1.2-4.5 9.6 9.1 0 1 1 19.1 0Z"/><path d="M8 12h.1m3.9 0h.1m3.9 0h.1" stroke-width="2.5"/></symbol>
   <symbol id="play" viewBox="0 0 24 24"><path d="m7 4 13 8-13 8Z"/></symbol>
   <symbol id="copy-icon" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h1"/></symbol>
   <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
@@ -34,10 +32,16 @@
 <a class="skip" href="#home">Skip to content</a>
 <header class="header">
  <div class="wrap mast">
-   <a class="brand" href="#home" aria-label="Kunal Bagul home">KB<span>.</span></a>
+   <a class="brand" href="#home" aria-label="Kunal Bagul home">KB<svg viewBox="-18 -18 36 36" fill="currentColor" aria-hidden="true">
+          <rect x="-18" y="-2" width="36" height="4" rx=".2" transform="rotate(0)"/>
+          <rect x="-18" y="-2" width="36" height="4" rx=".2" transform="rotate(36)"/>
+          <rect x="-18" y="-2" width="36" height="4" rx=".2" transform="rotate(72)"/>
+          <rect x="-18" y="-2" width="36" height="4" rx=".2" transform="rotate(108)"/>
+          <rect x="-18" y="-2" width="36" height="4" rx=".2" transform="rotate(144)"/>
+        </svg></a>
    <nav id="navigation" aria-label="Main navigation">
-     <a href="#home" aria-current="location">Home</a>
-     <a href="#projects">Projects</a>
+     <a class="nav-home" href="#home" aria-current="location">Home</a>
+     <a href="#projects">Work</a>
      <a href="#experience">Experience</a>
      <a href="#about">About</a>
      <a href="#skills">Skills</a>
@@ -45,91 +49,99 @@
    </nav>
    <div class="actions">
      <button id="theme" aria-label="Switch to light mode"><svg class="icon" aria-hidden="true"><use href="#sun"/></svg><svg class="icon" aria-hidden="true"><use href="#moon"/></svg></button>
-     <a class="btn outline contact-btn" href="#contact">Let’s talk <svg class="icon" aria-hidden="true"><use href="#chat"/></svg></a>
+     <a class="btn primary contact-btn" href="#contact">Let’s talk</a>
      <button id="menu" aria-controls="navigation" aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button>
    </div>
  </div>
 </header>
 <main>
  <section id="home" aria-labelledby="intro">
-  <div class="wrap hero">
-    <div class="intro">
-      <div class="available"><span></span>Available for work</div>
-      <h1 id="intro">Kunal Bagul<span>.</span></h1>
-      <p class="role">
-        <span class="role-label">Full-Stack Developer</span>
-        <span class="role-text" aria-hidden="true">Full-Stack Developer</span>
-        <button type="button" id="role-toggle" aria-label="Pause title animation" hidden></button>
-      </p>
-      <p class="lead">I build web apps with React, Node.js, Express and MongoDB, from the interface to the API.</p>
-      <div class="buttons">
-        <a class="btn primary" href="#projects"><svg class="icon" aria-hidden="true"><use href="#grid"/></svg>View projects</a>
-        <a class="btn outline" href="https://drive.google.com/file/d/1ioTCX0eTwld8eKwylF9JPUC3xLSWMFH-/view?usp=sharing" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>View resume</a>
+  <div class="hero-stage">
+    <svg class="waves" viewBox="0 0 816 444" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke="currentColor">
+      <path d="M363 484 C438 142 680 384 850 67"/>
+      <path d="M367.8 484 C445 147 685 389 850 74"/>
+      <path d="M372.6 484 C452 152 690 394 850 81"/>
+      <path d="M377.4 484 C459 157 695 399 850 88"/>
+      <path d="M382.2 484 C466 162 700 404 850 95"/>
+      <path d="M387 484 C473 167 705 409 850 102"/>
+      <path d="M391.8 484 C480 172 710 414 850 109"/>
+      <path d="M396.6 484 C487 177 715 419 850 116"/>
+      <path d="M401.4 484 C494 182 720 424 850 123"/>
+      <path d="M406.2 484 C501 187 725 429 850 130"/>
+      <path d="M411 484 C508 192 730 434 850 137"/>
+      <path d="M415.8 484 C515 197 735 439 850 144"/>
+      <path d="M420.6 484 C522 202 740 444 850 151"/>
+      <path d="M425.4 484 C529 207 745 449 850 158"/>
+      <path d="M430.2 484 C536 212 750 454 850 165"/>
+      <path d="M435 484 C543 217 755 459 850 172"/>
+      <path d="M439.8 484 C550 222 760 464 850 179"/>
+      <path d="M444.6 484 C557 227 765 469 850 186"/>
+      <path d="M449.4 484 C564 232 770 474 850 193"/>
+      <path d="M454.2 484 C571 237 775 479 850 200"/>
+      <path d="M459 484 C578 242 780 484 850 207"/>
+      <path d="M463.8 484 C585 247 785 489 850 214"/>
+      <path d="M468.6 484 C592 252 790 494 850 221"/>
+      <path d="M473.4 484 C599 257 795 499 850 228"/>
+      <path d="M478.2 484 C606 262 800 504 850 235"/>
+      <path d="M483 484 C613 267 805 509 850 242"/>
+      <path d="M487.8 484 C620 272 810 514 850 249"/>
+      <path d="M492.6 484 C627 277 815 519 850 256"/>
+      <path d="M497.4 484 C634 282 820 524 850 263"/>
+      <path d="M502.2 484 C641 287 825 529 850 270"/>
+      <path d="M507 484 C648 292 830 534 850 277"/>
+      <path d="M511.8 484 C655 297 835 539 850 284"/>
+      <path d="M516.6 484 C662 302 840 544 850 291"/>
+    </svg>
+    <div class="wrap hero">
+      <div class="intro">
+        <p class="hello">Hello, I’m</p>
+        <h1 id="intro">Kunal Bagul</h1>
+        <p class="role">
+          <span class="role-label">Full-Stack Developer</span>
+          <span class="role-text" aria-hidden="true">Full-Stack Developer</span>
+          <button type="button" id="role-toggle" aria-label="Pause title animation" hidden></button>
+        </p>
+        <p class="lead">I build REST APIs and connect them to React interfaces and MongoDB databases.</p>
+        <div class="buttons">
+          <a class="btn primary" href="#projects">Projects</a>
+          <a class="btn outline" href="https://drive.google.com/file/d/1ioTCX0eTwld8eKwylF9JPUC3xLSWMFH-/view?usp=sharing" target="_blank" rel="noopener noreferrer">Resume</a>
+        </div>
       </div>
-      <div class="byline"><div class="socials">
-  <a href="https://github.com/KunalBagul303" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg></a>
-  <a href="https://www.linkedin.com/in/kunal-bagul-b65264319/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg></a>
-  <a href="mailto:kunalbagul315@gmail.com" aria-label="Email Kunal"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg></a>
-  <a href="https://www.instagram.com/kunal_bagul303/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#instagram"/></svg></a>
-</div><span class="location"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Pune, India</span></div>
+      <div class="portrait">
+        <svg class="composition" viewBox="456 50 338 352" role="img" aria-label="Portrait of Kunal Bagul">
+          <defs>
+            <clipPath id="cutout">
+              <path d="M39 809 Q39 794 42 783 Q40 772 45 752 Q70 626 103 561 L105 555 Q128 532 162 516 L210 493 235 485 Q245 477 263 471 Q270 437 309 427 L310 408 294 371 Q281 373 274 348 Q262 330 265 293 L264 258 257 233 Q252 209 259 188 Q262 164 289 141 Q316 118 347 115 Q388 98 409 116 Q438 114 449 134 Q483 137 497 175 Q511 196 508 229 L502 269 Q518 286 504 321 Q501 344 487 356 L482 376 471 403 471 423 Q488 427 497 441 L512 466 522 469 525 474 Q559 483 578 498 L613 509 659 536 Q680 545 692 595 Q728 703 728 803 L723 819 718 920 672 1090 72 1100Z"/>
+            </clipPath>
+            <clipPath id="capsule"><rect x="500" y="71" width="250" height="309" rx="125"/></clipPath>
+            <linearGradient id="portrait-fill" x1=".8" y1=".1" x2=".1" y2=".8">
+              <stop stop-color="#f6cafe"/><stop offset="1" stop-color="#8f6cff"/>
+            </linearGradient>
+          </defs>
+          <g clip-path="url(#capsule)">
+            <rect x="490" y="62" width="272" height="338" fill="url(#portrait-fill)"/>
+            <g transform="translate(476 66) scale(.39)" clip-path="url(#cutout)">
+              <image href="assets/heroimg.jpeg" width="768" height="1107"/>
+            </g>
+          </g>
+          <rect x="492" y="63" width="266" height="325" rx="133" fill="none" stroke="currentColor" stroke-opacity=".55"/>
+          <g transform="translate(718 117) rotate(10) scale(1.639)" fill="white">
+            <rect x="-18" y="-2" width="36" height="4" rx=".2" transform="rotate(0)"/>
+            <rect x="-18" y="-2" width="36" height="4" rx=".2" transform="rotate(30)"/>
+            <rect x="-18" y="-2" width="36" height="4" rx=".2" transform="rotate(60)"/>
+            <rect x="-18" y="-2" width="36" height="4" rx=".2" transform="rotate(90)"/>
+            <rect x="-18" y="-2" width="36" height="4" rx=".2" transform="rotate(120)"/>
+            <rect x="-18" y="-2" width="36" height="4" rx=".2" transform="rotate(150)"/>
+          </g>
+          <g transform="translate(490 344) scale(.972)" fill="var(--accent)">
+            <rect x="-18" y="-2" width="36" height="4" rx=".2" transform="rotate(0)"/>
+            <rect x="-18" y="-2" width="36" height="4" rx=".2" transform="rotate(45)"/>
+            <rect x="-18" y="-2" width="36" height="4" rx=".2" transform="rotate(90)"/>
+            <rect x="-18" y="-2" width="36" height="4" rx=".2" transform="rotate(135)"/>
+          </g>
+        </svg>
+      </div>
     </div>
-    <div class="portrait">
-  <svg class="composition" viewBox="0 0 610 610" role="img" aria-label="Portrait of Kunal Bagul">
-    <defs>
-      <clipPath id="cutout">
-        <path d="M39 809 Q39 794 42 783 Q40 772 45 752 Q70 626 103 561 L105 555 Q128 532 162 516 L210 493 235 485 Q245 477 263 471 Q270 437 309 427 L310 408 294 371 Q281 373 274 348 Q262 330 265 293 L264 258 257 233 Q252 209 259 188 Q262 164 289 141 Q316 118 347 115 Q388 98 409 116 Q438 114 449 134 Q483 137 497 175 Q511 196 508 229 L502 269 Q518 286 504 321 Q501 344 487 356 L482 376 471 403 471 423 Q488 427 497 441 L512 466 522 469 525 474 Q559 483 578 498 L613 509 659 536 Q680 545 692 595 Q728 703 728 803 L723 819 718 920 672 1090 72 1100Z"/>
-      </clipPath>
-      <linearGradient id="yellow" x2=".85" y2="1">
-        <stop stop-color="#ffda47"/><stop offset="1" stop-color="#ffb800"/>
-      </linearGradient>
-      <linearGradient id="fade" x2="0" y2="1">
-        <stop offset=".68" stop-color="white"/><stop offset=".81" stop-color="white" stop-opacity=".82"/><stop offset=".98" stop-color="white" stop-opacity="0"/>
-      </linearGradient>
-      <mask id="bust"><rect width="610" height="610" fill="url(#fade)"/></mask>
-      <pattern id="half" width="10" height="10" patternUnits="userSpaceOnUse">
-        <circle cx="5" cy="5" r="1.6" fill="currentColor"/>
-      </pattern>
-      <pattern id="ink" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-        <circle cx="1" cy="1" r=".8" fill="#1e1400" opacity=".24"/>
-      </pattern>
-      <path id="spark" d="M0-30C2-7 5-3 24 0 5 3 2 7 0 30-2 7-5 3-24 0-5-3-2-7 0-30"/>
-    </defs>
-    <g class="accents">
-      <path fill="url(#half)" d="M420 81h106v110H420zM47 344h106v120H47z" opacity=".36"/>
-      <g fill="none" stroke="currentColor" stroke-width="1.2">
-        <circle cx="310" cy="305" r="235" opacity=".25" stroke-dasharray="3 7"/>
-        <path d="M115 175 A235 235 0 0 1 293 70 M540 257 A235 235 0 0 1 491 455" opacity=".45"/>
-      </g>
-      <circle cx="310" cy="305" r="212" fill="url(#yellow)"/>
-      <circle cx="310" cy="305" r="212" fill="url(#ink)"/>
-      <g class="orbit">
-        <ellipse cx="307" cy="324" rx="308" ry="89" transform="rotate(-24 307 324)" fill="none" stroke="var(--orbit)" stroke-width="1.8"/>
-      </g>
-      <circle cx="115" cy="175" r="5" fill="var(--gold)"/>
-      <circle cx="538" cy="365" r="4.5" fill="var(--gold)"/>
-    </g>
-    <g transform="translate(48 -34) scale(.68)" clip-path="url(#cutout)">
-      <rect width="768" height="900" fill="var(--bg)"/>
-    </g>
-    <g mask="url(#bust)">
-      <g transform="translate(48 -34) scale(.68)" clip-path="url(#cutout)">
-        <image href="assets/heroimg.jpeg" width="768" height="1107" class="photo"/>
-      </g>
-    </g>
-    <g fill="var(--gold)">
-      <use href="#spark" transform="translate(492 107) rotate(10) scale(1.05)"/>
-      <use href="#spark" transform="translate(524 77) scale(.43)"/>
-      <use href="#spark" transform="translate(50 381) scale(.62)"/>
-    </g>
-    <g class="brush" fill="none" stroke="var(--gold)" stroke-width="5" stroke-linecap="round">
-      <path d="m158 80-10-25m-8 39-23-17m14 38-26-4"/>
-    </g>
-    <g transform="translate(408 499) rotate(-10)" class="signature">
-      <text x="0" y="0" fill="currentColor">Kunal Bagul</text>
-      <path d="M-9 14 Q61 3 173 15 Q94 13 21 23" fill="none" stroke="var(--gold)" stroke-width="2.4" stroke-linecap="round"/>
-    </g>
-  </svg>
-</div>
   </div>
   <div class="stack-strip" aria-label="Main technologies">
  <div class="wrap stack-line">
@@ -283,16 +295,17 @@
  <section id="contact" class="block" aria-labelledby="contact-title">
   <div class="wrap section contact">
    <div>
+    <div class="available"><span></span>Available for work</div>
     <h2 id="contact-title">Let’s talk<span>.</span></h2>
     <p>Have a role or a project in mind? Send me a few details.</p>
     <div class="email-line"><a href="mailto:kunalbagul315@gmail.com">kunalbagul315@gmail.com</a><button id="copy" aria-label="Copy email address" title="Copy email address"><svg class="icon" aria-hidden="true"><use href="#copy-icon"/></svg></button></div>
     <p id="copy-status" role="status"></p>
-    <div class="socials">
-  <a href="https://github.com/KunalBagul303" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg></a>
-  <a href="https://www.linkedin.com/in/kunal-bagul-b65264319/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg></a>
-  <a href="mailto:kunalbagul315@gmail.com" aria-label="Email Kunal"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg></a>
-  <a href="https://www.instagram.com/kunal_bagul303/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#instagram"/></svg></a>
-</div>
+    <div class="byline"><div class="socials">
+      <a href="https://github.com/KunalBagul303" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg></a>
+      <a href="https://www.linkedin.com/in/kunal-bagul-b65264319/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg></a>
+      <a href="mailto:kunalbagul315@gmail.com" aria-label="Email Kunal"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg></a>
+      <a href="https://www.instagram.com/kunal_bagul303/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#instagram"/></svg></a>
+    </div><span class="location"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Pune, India</span></div>
    </div>
    <form id="compose" action="mailto:kunalbagul315@gmail.com" method="post" enctype="text/plain">
     <label>Name<input type="text" name="name" required maxlength="70" autocomplete="name" placeholder="Your name"></label>
