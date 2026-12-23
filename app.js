@@ -157,7 +157,7 @@ function updateStays() {
 }
 search.addEventListener('input', updateStays);
 sort.addEventListener('change', updateStays);
-get('#sample').addEventListener('click', () => {
+get('#sample')?.addEventListener('click', () => {
   search.value = '';
   sort.value = 'default';
   stays.forEach(stay => { stay.open = false; });
